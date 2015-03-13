@@ -1,4 +1,4 @@
-To get the device to should up in android studio in windows:
+# To get the device to should up in android studio in windows:
 1. Get usb driver they provide on the chipsee disc that came with the screen.
 2. Disable driver integrity checks. 
    *To do this, open a run window and type: bcdedit /set nointegritychecks ON and then restart the computer. 
